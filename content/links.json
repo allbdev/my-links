@@ -103,6 +103,15 @@
     {
       "type": "link",
       "title": {
+        "en": "Signal · my engineering blog",
+        "pt": "Signal · meu blog de engenharia"
+      },
+      "url": "https://signal.vinicius-albuquerque.com.br",
+      "image": "/thumbs/signal.svg"
+    },
+    {
+      "type": "link",
+      "title": {
         "en": "Cofre · macOS vault for dev secrets",
         "pt": "Cofre · cofre de segredos de dev para macOS"
       },
